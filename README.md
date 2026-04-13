@@ -1,0 +1,1 @@
+# Triangle-Pattern-by-Function
